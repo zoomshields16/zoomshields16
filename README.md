@@ -1,4 +1,4 @@
-### Hi, I'm Zoom 👋
+### Hi, I'm Zoom Shields 👋
 
 I'm a Computer Science student at **SMU** (graduating Fall 2027) and a former Software Engineering Intern at **Home Zone Furniture**.
 I mostly build backend services and data pipelines in **Python** and **Java**. Lately I've been building ELT pipelines with dbt and Postgres.
